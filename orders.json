@@ -1,0 +1,242 @@
+[
+  {
+    "order_id": "O134",
+    "user_id": "U54",
+    "product_id": "P10",
+    "quantity": 3,
+    "price": 349.50,
+    "payment_mode": "CARD",
+    "order_ts": "2025-01-09 14:23:12",
+    "delivery_city": "Kolkata"
+  },
+  {
+    "order_id": "O135",
+    "user_id": "U55",
+    "product_id": "P14",
+    "quantity": 1,
+    "price": 1299.00,
+    "payment_mode": "UPI",
+    "order_ts": "2025-01-10 09:45:30",
+    "delivery_city": "Chennai"
+  },
+  {
+    "order_id": "O136",
+    "user_id": "U56",
+    "product_id": "P5",
+    "quantity": 2,
+    "price": 599.99,
+    "payment_mode": "COD",
+    "order_ts": "2025-01-10 16:12:55",
+    "delivery_city": "Mumbai"
+  },
+  {
+    "order_id": "O137",
+    "user_id": "U57",
+    "product_id": "P8",
+    "quantity": 4,
+    "price": 799.00,
+    "payment_mode": "CARD",
+    "order_ts": "2025-01-11 11:30:44",
+    "delivery_city": "Delhi"
+  },
+  {
+    "order_id": "O138",
+    "user_id": "U58",
+    "product_id": "P12",
+    "quantity": 2,
+    "price": 1499.00,
+    "payment_mode": "UPI",
+    "order_ts": "2025-01-12 10:05:20",
+    "delivery_city": "Bangalore"
+  },
+  {
+    "order_id": "O139",
+    "user_id": "U59",
+    "product_id": "P3",
+    "quantity": 1,
+    "price": 199.99,
+    "payment_mode": "CARD",
+    "order_ts": "2025-01-12 18:45:10",
+    "delivery_city": "Hyderabad"
+  },
+  {
+    "order_id": "O140",
+    "user_id": "U60",
+    "product_id": "P7",
+    "quantity": 5,
+    "price": 499.00,
+    "payment_mode": "COD",
+    "order_ts": "2025-01-13 09:20:00",
+    "delivery_city": "Pune"
+  },
+  {
+    "order_id": "O141",
+    "user_id": "U61",
+    "product_id": "P9",
+    "quantity": 3,
+    "price": 899.99,
+    "payment_mode": "UPI",
+    "order_ts": "2025-01-13 15:55:12",
+    "delivery_city": "Chennai"
+  },
+  {
+    "order_id": "O142",
+    "user_id": "U62",
+    "product_id": "P11",
+    "quantity": 2,
+    "price": 1299.00,
+    "payment_mode": "CARD",
+    "order_ts": "2025-01-14 10:15:22",
+    "delivery_city": "Kolkata"
+  },
+  {
+    "order_id": "O143",
+    "user_id": "U63",
+    "product_id": "P4",
+    "quantity": 1,
+    "price": 599.50,
+    "payment_mode": "UPI",
+    "order_ts": "2025-01-14 12:45:55",
+    "delivery_city": "Mumbai"
+  },
+  {
+    "order_id": "O144",
+    "user_id": "U64",
+    "product_id": "P16",
+    "quantity": 3,
+    "price": 799.99,
+    "payment_mode": "COD",
+    "order_ts": "2025-01-15 09:05:41",
+    "delivery_city": "Bangalore"
+  },
+  {
+    "order_id": "O145",
+    "user_id": "U65",
+    "product_id": "P2",
+    "quantity": 5,
+    "price": 499.25,
+    "payment_mode": "UPI",
+    "order_ts": "2025-01-15 16:32:10",
+    "delivery_city": "Chennai"
+  },
+  {
+    "order_id": "O146",
+    "user_id": "U66",
+    "product_id": "P5",
+    "quantity": 2,
+    "price": 1499.99,
+    "payment_mode": "CARD",
+    "order_ts": "2025-01-16 11:18:54",
+    "delivery_city": "Hyderabad"
+  },
+  {
+    "order_id": "O147",
+    "user_id": "U67",
+    "product_id": "P14",
+    "quantity": 1,
+    "price": 2499.00,
+    "payment_mode": "CARD",
+    "order_ts": "2025-01-16 19:44:33",
+    "delivery_city": "Pune"
+  },
+  {
+    "order_id": "O148",
+    "user_id": "U68",
+    "product_id": "P7",
+    "quantity": 4,
+    "price": 499.99,
+    "payment_mode": "UPI",
+    "order_ts": "2025-01-17 08:56:12",
+    "delivery_city": "Mumbai"
+  },
+  {
+    "order_id": "O149",
+    "user_id": "U69",
+    "product_id": "P6",
+    "quantity": 2,
+    "price": 399.00,
+    "payment_mode": "COD",
+    "order_ts": "2025-01-17 11:05:00",
+    "delivery_city": "Bangalore"
+  },
+  {
+    "order_id": "O150",
+    "user_id": "U70",
+    "product_id": "P12",
+    "quantity": 3,
+    "price": 1599.50,
+    "payment_mode": "CARD",
+    "order_ts": "2025-01-18 14:23:12",
+    "delivery_city": "Kolkata"
+  },
+  {
+    "order_id": "O151",
+    "user_id": "U71",
+    "product_id": "P8",
+    "quantity": 1,
+    "price": 999.00,
+    "payment_mode": "UPI",
+    "order_ts": "2025-01-18 09:45:30",
+    "delivery_city": "Chennai"
+  },
+  {
+    "order_id": "O152",
+    "user_id": "U72",
+    "product_id": "P9",
+    "quantity": 2,
+    "price": 649.99,
+    "payment_mode": "COD",
+    "order_ts": "2025-01-19 16:12:55",
+    "delivery_city": "Mumbai"
+  },
+  {
+    "order_id": "O153",
+    "user_id": "U73",
+    "product_id": "P15",
+    "quantity": 4,
+    "price": 799.00,
+    "payment_mode": "CARD",
+    "order_ts": "2025-01-19 11:30:44",
+    "delivery_city": "Delhi"
+  },
+  {
+    "order_id": "O154",
+    "user_id": "U74",
+    "product_id": "P3",
+    "quantity": 2,
+    "price": 1499.00,
+    "payment_mode": "UPI",
+    "order_ts": "2025-01-20 10:05:20",
+    "delivery_city": "Bangalore"
+  },
+  {
+    "order_id": "O155",
+    "user_id": "U75",
+    "product_id": "P11",
+    "quantity": 1,
+    "price": 199.99,
+    "payment_mode": "CARD",
+    "order_ts": "2025-01-20 18:45:10",
+    "delivery_city": "Hyderabad"
+  },
+  {
+    "order_id": "O156",
+    "user_id": "U76",
+    "product_id": "P13",
+    "quantity": 5,
+    "price": 499.00,
+    "payment_mode": "COD",
+    "order_ts": "2025-01-21 09:20:00",
+    "delivery_city": "Pune"
+  },
+  {
+    "order_id": "O157",
+    "user_id": "U77",
+    "product_id": "P10",
+    "quantity": 3,
+    "price": 899.99,
+    "payment_mode": "UPI",
+    "order_ts": "2025-01-21 15:55:12",
+    "delivery_city": "Chennai"
+  }
+]
